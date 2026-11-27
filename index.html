@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavender Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-container">
+
+        <header class="gallery-header">
+            <h1>Lavender Moments</h1>
+            <p>A little collection of beautiful things ♡</p>
+        </header>
+
+        <div class="filter-buttons">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="lavender">Lavender</button>
+            <button data-filter="flowers">Flowers</button>
+            <button data-filter="dreamy">Dreamy</button>
+            <button data-filter="cozy">Cozy</button>
+            <button data-filter="nature">Nature</button>
+            <button data-filter="night-sky">Night Sky</button>
+        </div>
+
+        <div class="gallery" id="gallery">
+
+        </div>
+
+        <div class="lightbox" id="lightbox">
+            <span class="close-btn" id="close-btn">&times;</span>
+
+            <button class="prev-btn" id="prev-btn">&#10094;</button>
+
+            <img id="lightbox-img" src="" alt="Preview Image">
+
+            <button class="next-btn" id="next-btn">&#10095;</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
